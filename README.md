@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/SairajTripathy-0077/DSA/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1408-string-matching-in-an-array](https://github.com/SairajTripathy-0077/DSA/tree/master/1408-string-matching-in-an-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/SairajTripathy-0077/DSA/tree/master/1991-find-the-middle-index-in-array) |
+| [2078-two-furthest-houses-with-different-colors](https://github.com/SairajTripathy-0077/DSA/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2293-min-max-game](https://github.com/SairajTripathy-0077/DSA/tree/master/2293-min-max-game) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/SairajTripathy-0077/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/SairajTripathy-0077/DSA/tree/master/2559-count-vowel-strings-in-ranges) |
@@ -285,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0455-assign-cookies](https://github.com/SairajTripathy-0077/DSA/tree/master/0455-assign-cookies) |
 | [0767-reorganize-string](https://github.com/SairajTripathy-0077/DSA/tree/master/0767-reorganize-string) |
+| [2078-two-furthest-houses-with-different-colors](https://github.com/SairajTripathy-0077/DSA/tree/master/2078-two-furthest-houses-with-different-colors) |
 ## Sliding Window
 |  |
 | ------- |
