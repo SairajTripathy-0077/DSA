@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/SairajTripathy-0077/DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1052-grumpy-bookstore-owner](https://github.com/SairajTripathy-0077/DSA/tree/master/1052-grumpy-bookstore-owner) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/SairajTripathy-0077/DSA/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
+| [1389-create-target-array-in-the-given-order](https://github.com/SairajTripathy-0077/DSA/tree/master/1389-create-target-array-in-the-given-order) |
 | [1408-string-matching-in-an-array](https://github.com/SairajTripathy-0077/DSA/tree/master/1408-string-matching-in-an-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/SairajTripathy-0077/DSA/tree/master/1991-find-the-middle-index-in-array) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/SairajTripathy-0077/DSA/tree/master/2078-two-furthest-houses-with-different-colors) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/SairajTripathy-0077/DSA/tree/master/0043-multiply-strings) |
 | [0735-asteroid-collision](https://github.com/SairajTripathy-0077/DSA/tree/master/0735-asteroid-collision) |
 | [0946-validate-stack-sequences](https://github.com/SairajTripathy-0077/DSA/tree/master/0946-validate-stack-sequences) |
+| [1389-create-target-array-in-the-given-order](https://github.com/SairajTripathy-0077/DSA/tree/master/1389-create-target-array-in-the-given-order) |
 | [2293-min-max-game](https://github.com/SairajTripathy-0077/DSA/tree/master/2293-min-max-game) |
 | [2390-removing-stars-from-a-string](https://github.com/SairajTripathy-0077/DSA/tree/master/2390-removing-stars-from-a-string) |
 ## Stack
