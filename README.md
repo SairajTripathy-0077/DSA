@@ -151,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/SairajTripathy-0077/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/SairajTripathy-0077/DSA/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/SairajTripathy-0077/DSA/tree/master/0225-implement-stack-using-queues) |
+| [0234-palindrome-linked-list](https://github.com/SairajTripathy-0077/DSA/tree/master/0234-palindrome-linked-list) |
 | [0735-asteroid-collision](https://github.com/SairajTripathy-0077/DSA/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/SairajTripathy-0077/DSA/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/SairajTripathy-0077/DSA/tree/master/0853-car-fleet) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/SairajTripathy-0077/DSA/tree/master/0143-reorder-list) |
 | [0151-reverse-words-in-a-string](https://github.com/SairajTripathy-0077/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0202-happy-number](https://github.com/SairajTripathy-0077/DSA/tree/master/0202-happy-number) |
+| [0234-palindrome-linked-list](https://github.com/SairajTripathy-0077/DSA/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/SairajTripathy-0077/DSA/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/SairajTripathy-0077/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/SairajTripathy-0077/DSA/tree/master/0349-intersection-of-two-arrays) |
@@ -207,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/SairajTripathy-0077/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/SairajTripathy-0077/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/SairajTripathy-0077/DSA/tree/master/0143-reorder-list) |
+| [0234-palindrome-linked-list](https://github.com/SairajTripathy-0077/DSA/tree/master/0234-palindrome-linked-list) |
 | [0705-design-hashset](https://github.com/SairajTripathy-0077/DSA/tree/master/0705-design-hashset) |
 ## Prefix Sum
 |  |
@@ -240,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/SairajTripathy-0077/DSA/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/SairajTripathy-0077/DSA/tree/master/0050-powx-n) |
 | [0143-reorder-list](https://github.com/SairajTripathy-0077/DSA/tree/master/0143-reorder-list) |
+| [0234-palindrome-linked-list](https://github.com/SairajTripathy-0077/DSA/tree/master/0234-palindrome-linked-list) |
 ## Design
 |  |
 | ------- |
